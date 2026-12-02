@@ -17705,6 +17705,18 @@
       "name": "Clavotrapezius (R)",
       "definition": "Right clavicular part of trapezius muscle",
       "parent": "BAP_0000050"
+    },
+    "BAP_0099154": {
+      "id": "BAP_0099154",
+      "name": "Nictitating membrane (L)",
+      "definition": "Left nictitating membrane; the third eyelid",
+      "parent": "BAP_0020007"
+    },
+    "BAP_0099155": {
+      "id": "BAP_0099155",
+      "name": "Nictitating membrane (R)",
+      "definition": "Right nictitating membrane; the third eyelid",
+      "parent": "BAP_0020007"
     }
   },
   "tree": [
@@ -18066,6 +18078,16 @@
                       "definition": "Right vibrissae - tactile hairs"
                     }
                   ]
+                },
+                {
+                  "id": "BAP_0099154",
+                  "name": "Nictitating membrane (L)",
+                  "definition": "Left nictitating membrane; the third eyelid"
+                },
+                {
+                  "id": "BAP_0099155",
+                  "name": "Nictitating membrane (R)",
+                  "definition": "Right nictitating membrane; the third eyelid"
                 },
                 {
                   "id": "BAP_0099092",
