@@ -17867,6 +17867,30 @@
       "name": "Neck dense irregular connective tissue",
       "definition": "Dense irregular connective tissue of the neck",
       "parent": "BAP_0099175"
+    },
+    "BAP_0099181": {
+      "id": "BAP_0099181",
+      "name": "Greater petrosal nerve (L)",
+      "definition": "Left greater petrosal nerve; a parasympathetic branch of the facial nerve",
+      "parent": "BAP_0021974"
+    },
+    "BAP_0099182": {
+      "id": "BAP_0099182",
+      "name": "Greater petrosal nerve (R)",
+      "definition": "Right greater petrosal nerve; a parasympathetic branch of the facial nerve",
+      "parent": "BAP_0021975"
+    },
+    "BAP_0099183": {
+      "id": "BAP_0099183",
+      "name": "Geniculate ganglion (L)",
+      "definition": "Left geniculate ganglion; the sensory ganglion of the facial nerve",
+      "parent": "BAP_0021974"
+    },
+    "BAP_0099184": {
+      "id": "BAP_0099184",
+      "name": "Geniculate ganglion (R)",
+      "definition": "Right geniculate ganglion; the sensory ganglion of the facial nerve",
+      "parent": "BAP_0021975"
     }
   },
   "tree": [
@@ -32847,12 +32871,36 @@
                         {
                           "id": "BAP_0021974",
                           "name": "Facial nerve (L)",
-                          "definition": "Left seventh cranial nerve, motor for facial expression"
+                          "definition": "Left seventh cranial nerve, motor for facial expression",
+                          "children": [
+                            {
+                              "id": "BAP_0099183",
+                              "name": "Geniculate ganglion (L)",
+                              "definition": "Left geniculate ganglion; the sensory ganglion of the facial nerve"
+                            },
+                            {
+                              "id": "BAP_0099181",
+                              "name": "Greater petrosal nerve (L)",
+                              "definition": "Left greater petrosal nerve; a parasympathetic branch of the facial nerve"
+                            }
+                          ]
                         },
                         {
                           "id": "BAP_0021975",
                           "name": "Facial nerve (R)",
-                          "definition": "Right seventh cranial nerve, motor for facial expression"
+                          "definition": "Right seventh cranial nerve, motor for facial expression",
+                          "children": [
+                            {
+                              "id": "BAP_0099184",
+                              "name": "Geniculate ganglion (R)",
+                              "definition": "Right geniculate ganglion; the sensory ganglion of the facial nerve"
+                            },
+                            {
+                              "id": "BAP_0099182",
+                              "name": "Greater petrosal nerve (R)",
+                              "definition": "Right greater petrosal nerve; a parasympathetic branch of the facial nerve"
+                            }
+                          ]
                         },
                         {
                           "id": "BAP_0021978",
