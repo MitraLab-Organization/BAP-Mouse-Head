@@ -17717,6 +17717,156 @@
       "name": "Nictitating membrane (R)",
       "definition": "Right nictitating membrane; the third eyelid",
       "parent": "BAP_0020007"
+    },
+    "BAP_0099156": {
+      "id": "BAP_0099156",
+      "name": "Tympanic bulla (L)",
+      "definition": "Left tympanic bulla; the bony capsule of the middle ear on the ventral neurocranium",
+      "parent": "BAP_0000138"
+    },
+    "BAP_0099157": {
+      "id": "BAP_0099157",
+      "name": "Tympanic bulla (R)",
+      "definition": "Right tympanic bulla; the bony capsule of the middle ear on the ventral neurocranium",
+      "parent": "BAP_0000138"
+    },
+    "BAP_0099158": {
+      "id": "BAP_0099158",
+      "name": "Petrosal (L)",
+      "definition": "Left petrosal; the petrous part of the temporal bone, housing the inner ear",
+      "parent": "BAP_0000138"
+    },
+    "BAP_0099159": {
+      "id": "BAP_0099159",
+      "name": "Petrosal (R)",
+      "definition": "Right petrosal; the petrous part of the temporal bone, housing the inner ear",
+      "parent": "BAP_0000138"
+    },
+    "BAP_0099160": {
+      "id": "BAP_0099160",
+      "name": "Suboccipital muscles",
+      "definition": "Muscles of the craniocervical junction that extend and rotate the head",
+      "parent": "BAP_0021101"
+    },
+    "BAP_0099161": {
+      "id": "BAP_0099161",
+      "name": "Rectus capitis dorsalis major (L)",
+      "definition": "Left rectus capitis dorsalis major; extends the head and rotates it to the same side",
+      "parent": "BAP_0099160"
+    },
+    "BAP_0099162": {
+      "id": "BAP_0099162",
+      "name": "Rectus capitis dorsalis major (R)",
+      "definition": "Right rectus capitis dorsalis major; extends the head and rotates it to the same side",
+      "parent": "BAP_0099160"
+    },
+    "BAP_0099163": {
+      "id": "BAP_0099163",
+      "name": "Rectus capitis dorsalis minor (L)",
+      "definition": "Left rectus capitis dorsalis minor; extends the head at the atlanto-occipital joint",
+      "parent": "BAP_0099160"
+    },
+    "BAP_0099164": {
+      "id": "BAP_0099164",
+      "name": "Rectus capitis dorsalis minor (R)",
+      "definition": "Right rectus capitis dorsalis minor; extends the head at the atlanto-occipital joint",
+      "parent": "BAP_0099160"
+    },
+    "BAP_0099165": {
+      "id": "BAP_0099165",
+      "name": "Obliquus capitis cranialis (L)",
+      "definition": "Left obliquus capitis cranialis; extends and laterally flexes the head",
+      "parent": "BAP_0099160"
+    },
+    "BAP_0099166": {
+      "id": "BAP_0099166",
+      "name": "Obliquus capitis cranialis (R)",
+      "definition": "Right obliquus capitis cranialis; extends and laterally flexes the head",
+      "parent": "BAP_0099160"
+    },
+    "BAP_0099167": {
+      "id": "BAP_0099167",
+      "name": "Obliquus capitis caudalis (L)",
+      "definition": "Left obliquus capitis caudalis; rotates the atlas on the axis",
+      "parent": "BAP_0099160"
+    },
+    "BAP_0099168": {
+      "id": "BAP_0099168",
+      "name": "Obliquus capitis caudalis (R)",
+      "definition": "Right obliquus capitis caudalis; rotates the atlas on the axis",
+      "parent": "BAP_0099160"
+    },
+    "BAP_0099169": {
+      "id": "BAP_0099169",
+      "name": "Connective tissue",
+      "definition": "Connective tissues of the head",
+      "parent": "BAP_0000001"
+    },
+    "BAP_0099170": {
+      "id": "BAP_0099170",
+      "name": "Brown adipose tissue",
+      "definition": "Brown adipose tissue of the head",
+      "parent": "BAP_0099169"
+    },
+    "BAP_0099171": {
+      "id": "BAP_0099171",
+      "name": "White adipose tissue",
+      "definition": "White adipose tissue of the head",
+      "parent": "BAP_0099169"
+    },
+    "BAP_0099172": {
+      "id": "BAP_0099172",
+      "name": "Loose connective tissue (areolar)",
+      "definition": "Areolar connective tissue of the head",
+      "parent": "BAP_0099169"
+    },
+    "BAP_0099173": {
+      "id": "BAP_0099173",
+      "name": "Dense regular connective tissue",
+      "definition": "Dense regular connective tissue of the head",
+      "parent": "BAP_0099169"
+    },
+    "BAP_0099174": {
+      "id": "BAP_0099174",
+      "name": "Dense irregular connective tissue",
+      "definition": "Dense irregular connective tissue of the head",
+      "parent": "BAP_0099169"
+    },
+    "BAP_0099175": {
+      "id": "BAP_0099175",
+      "name": "Connective tissue",
+      "definition": "Connective tissues of the neck",
+      "parent": "BAP_0000002"
+    },
+    "BAP_0099176": {
+      "id": "BAP_0099176",
+      "name": "Brown adipose tissue",
+      "definition": "Brown adipose tissue of the neck",
+      "parent": "BAP_0099175"
+    },
+    "BAP_0099177": {
+      "id": "BAP_0099177",
+      "name": "White adipose tissue",
+      "definition": "White adipose tissue of the neck",
+      "parent": "BAP_0099175"
+    },
+    "BAP_0099178": {
+      "id": "BAP_0099178",
+      "name": "Loose connective tissue (areolar)",
+      "definition": "Areolar connective tissue of the neck",
+      "parent": "BAP_0099175"
+    },
+    "BAP_0099179": {
+      "id": "BAP_0099179",
+      "name": "Dense regular connective tissue",
+      "definition": "Dense regular connective tissue of the neck",
+      "parent": "BAP_0099175"
+    },
+    "BAP_0099180": {
+      "id": "BAP_0099180",
+      "name": "Dense irregular connective tissue",
+      "definition": "Dense irregular connective tissue of the neck",
+      "parent": "BAP_0099175"
     }
   },
   "tree": [
@@ -17786,6 +17936,38 @@
           "name": "Head",
           "definition": "Head region of the mouse",
           "children": [
+            {
+              "id": "BAP_0099169",
+              "name": "Connective tissue",
+              "definition": "Connective tissues of the head",
+              "children": [
+                {
+                  "id": "BAP_0099170",
+                  "name": "Brown adipose tissue",
+                  "definition": "Brown adipose tissue of the head"
+                },
+                {
+                  "id": "BAP_0099174",
+                  "name": "Dense irregular connective tissue",
+                  "definition": "Dense irregular connective tissue of the head"
+                },
+                {
+                  "id": "BAP_0099173",
+                  "name": "Dense regular connective tissue",
+                  "definition": "Dense regular connective tissue of the head"
+                },
+                {
+                  "id": "BAP_0099172",
+                  "name": "Loose connective tissue (areolar)",
+                  "definition": "Areolar connective tissue of the head"
+                },
+                {
+                  "id": "BAP_0099171",
+                  "name": "White adipose tissue",
+                  "definition": "White adipose tissue of the head"
+                }
+              ]
+            },
             {
               "id": "BAP_0020006",
               "name": "Head cavities and passages",
@@ -18982,6 +19164,16 @@
                           "definition": "Right parietal bone of neurocranium"
                         },
                         {
+                          "id": "BAP_0099158",
+                          "name": "Petrosal (L)",
+                          "definition": "Left petrosal; the petrous part of the temporal bone, housing the inner ear"
+                        },
+                        {
+                          "id": "BAP_0099159",
+                          "name": "Petrosal (R)",
+                          "definition": "Right petrosal; the petrous part of the temporal bone, housing the inner ear"
+                        },
+                        {
                           "id": "BAP_0021756",
                           "name": "Presphenoid (L)",
                           "definition": "Left presphenoid bone; anterior part of sphenoid complex"
@@ -18990,6 +19182,16 @@
                           "id": "BAP_0021757",
                           "name": "Presphenoid (R)",
                           "definition": "Right presphenoid bone; anterior part of sphenoid complex"
+                        },
+                        {
+                          "id": "BAP_0099156",
+                          "name": "Tympanic bulla (L)",
+                          "definition": "Left tympanic bulla; the bony capsule of the middle ear on the ventral neurocranium"
+                        },
+                        {
+                          "id": "BAP_0099157",
+                          "name": "Tympanic bulla (R)",
+                          "definition": "Right tympanic bulla; the bony capsule of the middle ear on the ventral neurocranium"
                         },
                         {
                           "id": "BAP_0021786",
@@ -32998,6 +33200,38 @@
           "definition": null,
           "children": [
             {
+              "id": "BAP_0099175",
+              "name": "Connective tissue",
+              "definition": "Connective tissues of the neck",
+              "children": [
+                {
+                  "id": "BAP_0099176",
+                  "name": "Brown adipose tissue",
+                  "definition": "Brown adipose tissue of the neck"
+                },
+                {
+                  "id": "BAP_0099180",
+                  "name": "Dense irregular connective tissue",
+                  "definition": "Dense irregular connective tissue of the neck"
+                },
+                {
+                  "id": "BAP_0099179",
+                  "name": "Dense regular connective tissue",
+                  "definition": "Dense regular connective tissue of the neck"
+                },
+                {
+                  "id": "BAP_0099178",
+                  "name": "Loose connective tissue (areolar)",
+                  "definition": "Areolar connective tissue of the neck"
+                },
+                {
+                  "id": "BAP_0099177",
+                  "name": "White adipose tissue",
+                  "definition": "White adipose tissue of the neck"
+                }
+              ]
+            },
+            {
               "id": "BAP_0021005",
               "name": "Neck cavities and passages",
               "definition": "Anatomical passages of the neck",
@@ -33465,6 +33699,53 @@
                           "id": "BAP_0021939",
                           "name": "Thyrohyoideus (R)",
                           "definition": "Right muscle that depresses hyoid and elevates thyroid"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "BAP_0099160",
+                      "name": "Suboccipital muscles",
+                      "definition": "Muscles of the craniocervical junction that extend and rotate the head",
+                      "children": [
+                        {
+                          "id": "BAP_0099167",
+                          "name": "Obliquus capitis caudalis (L)",
+                          "definition": "Left obliquus capitis caudalis; rotates the atlas on the axis"
+                        },
+                        {
+                          "id": "BAP_0099168",
+                          "name": "Obliquus capitis caudalis (R)",
+                          "definition": "Right obliquus capitis caudalis; rotates the atlas on the axis"
+                        },
+                        {
+                          "id": "BAP_0099165",
+                          "name": "Obliquus capitis cranialis (L)",
+                          "definition": "Left obliquus capitis cranialis; extends and laterally flexes the head"
+                        },
+                        {
+                          "id": "BAP_0099166",
+                          "name": "Obliquus capitis cranialis (R)",
+                          "definition": "Right obliquus capitis cranialis; extends and laterally flexes the head"
+                        },
+                        {
+                          "id": "BAP_0099161",
+                          "name": "Rectus capitis dorsalis major (L)",
+                          "definition": "Left rectus capitis dorsalis major; extends the head and rotates it to the same side"
+                        },
+                        {
+                          "id": "BAP_0099162",
+                          "name": "Rectus capitis dorsalis major (R)",
+                          "definition": "Right rectus capitis dorsalis major; extends the head and rotates it to the same side"
+                        },
+                        {
+                          "id": "BAP_0099163",
+                          "name": "Rectus capitis dorsalis minor (L)",
+                          "definition": "Left rectus capitis dorsalis minor; extends the head at the atlanto-occipital joint"
+                        },
+                        {
+                          "id": "BAP_0099164",
+                          "name": "Rectus capitis dorsalis minor (R)",
+                          "definition": "Right rectus capitis dorsalis minor; extends the head at the atlanto-occipital joint"
                         }
                       ]
                     }
