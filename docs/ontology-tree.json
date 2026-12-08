@@ -17798,73 +17798,73 @@
     },
     "BAP_0099169": {
       "id": "BAP_0099169",
-      "name": "Connective tissue",
+      "name": "Head connective tissue",
       "definition": "Connective tissues of the head",
       "parent": "BAP_0000001"
     },
     "BAP_0099170": {
       "id": "BAP_0099170",
-      "name": "Brown adipose tissue",
+      "name": "Head brown adipose tissue",
       "definition": "Brown adipose tissue of the head",
       "parent": "BAP_0099169"
     },
     "BAP_0099171": {
       "id": "BAP_0099171",
-      "name": "White adipose tissue",
+      "name": "Head white adipose tissue",
       "definition": "White adipose tissue of the head",
       "parent": "BAP_0099169"
     },
     "BAP_0099172": {
       "id": "BAP_0099172",
-      "name": "Loose connective tissue (areolar)",
+      "name": "Head loose connective tissue (areolar)",
       "definition": "Areolar connective tissue of the head",
       "parent": "BAP_0099169"
     },
     "BAP_0099173": {
       "id": "BAP_0099173",
-      "name": "Dense regular connective tissue",
+      "name": "Head dense regular connective tissue",
       "definition": "Dense regular connective tissue of the head",
       "parent": "BAP_0099169"
     },
     "BAP_0099174": {
       "id": "BAP_0099174",
-      "name": "Dense irregular connective tissue",
+      "name": "Head dense irregular connective tissue",
       "definition": "Dense irregular connective tissue of the head",
       "parent": "BAP_0099169"
     },
     "BAP_0099175": {
       "id": "BAP_0099175",
-      "name": "Connective tissue",
+      "name": "Neck connective tissue",
       "definition": "Connective tissues of the neck",
       "parent": "BAP_0000002"
     },
     "BAP_0099176": {
       "id": "BAP_0099176",
-      "name": "Brown adipose tissue",
+      "name": "Neck brown adipose tissue",
       "definition": "Brown adipose tissue of the neck",
       "parent": "BAP_0099175"
     },
     "BAP_0099177": {
       "id": "BAP_0099177",
-      "name": "White adipose tissue",
+      "name": "Neck white adipose tissue",
       "definition": "White adipose tissue of the neck",
       "parent": "BAP_0099175"
     },
     "BAP_0099178": {
       "id": "BAP_0099178",
-      "name": "Loose connective tissue (areolar)",
+      "name": "Neck loose connective tissue (areolar)",
       "definition": "Areolar connective tissue of the neck",
       "parent": "BAP_0099175"
     },
     "BAP_0099179": {
       "id": "BAP_0099179",
-      "name": "Dense regular connective tissue",
+      "name": "Neck dense regular connective tissue",
       "definition": "Dense regular connective tissue of the neck",
       "parent": "BAP_0099175"
     },
     "BAP_0099180": {
       "id": "BAP_0099180",
-      "name": "Dense irregular connective tissue",
+      "name": "Neck dense irregular connective tissue",
       "definition": "Dense irregular connective tissue of the neck",
       "parent": "BAP_0099175"
     }
@@ -17936,38 +17936,6 @@
           "name": "Head",
           "definition": "Head region of the mouse",
           "children": [
-            {
-              "id": "BAP_0099169",
-              "name": "Connective tissue",
-              "definition": "Connective tissues of the head",
-              "children": [
-                {
-                  "id": "BAP_0099170",
-                  "name": "Brown adipose tissue",
-                  "definition": "Brown adipose tissue of the head"
-                },
-                {
-                  "id": "BAP_0099174",
-                  "name": "Dense irregular connective tissue",
-                  "definition": "Dense irregular connective tissue of the head"
-                },
-                {
-                  "id": "BAP_0099173",
-                  "name": "Dense regular connective tissue",
-                  "definition": "Dense regular connective tissue of the head"
-                },
-                {
-                  "id": "BAP_0099172",
-                  "name": "Loose connective tissue (areolar)",
-                  "definition": "Areolar connective tissue of the head"
-                },
-                {
-                  "id": "BAP_0099171",
-                  "name": "White adipose tissue",
-                  "definition": "White adipose tissue of the head"
-                }
-              ]
-            },
             {
               "id": "BAP_0020006",
               "name": "Head cavities and passages",
@@ -18071,6 +18039,38 @@
                   "id": "BAP_0021727",
                   "name": "Paranasal sinuses (R)",
                   "definition": "Right paranasal sinus cavities"
+                }
+              ]
+            },
+            {
+              "id": "BAP_0099169",
+              "name": "Head connective tissue",
+              "definition": "Connective tissues of the head",
+              "children": [
+                {
+                  "id": "BAP_0099170",
+                  "name": "Head brown adipose tissue",
+                  "definition": "Brown adipose tissue of the head"
+                },
+                {
+                  "id": "BAP_0099174",
+                  "name": "Head dense irregular connective tissue",
+                  "definition": "Dense irregular connective tissue of the head"
+                },
+                {
+                  "id": "BAP_0099173",
+                  "name": "Head dense regular connective tissue",
+                  "definition": "Dense regular connective tissue of the head"
+                },
+                {
+                  "id": "BAP_0099172",
+                  "name": "Head loose connective tissue (areolar)",
+                  "definition": "Areolar connective tissue of the head"
+                },
+                {
+                  "id": "BAP_0099171",
+                  "name": "Head white adipose tissue",
+                  "definition": "White adipose tissue of the head"
                 }
               ]
             },
@@ -33200,38 +33200,6 @@
           "definition": null,
           "children": [
             {
-              "id": "BAP_0099175",
-              "name": "Connective tissue",
-              "definition": "Connective tissues of the neck",
-              "children": [
-                {
-                  "id": "BAP_0099176",
-                  "name": "Brown adipose tissue",
-                  "definition": "Brown adipose tissue of the neck"
-                },
-                {
-                  "id": "BAP_0099180",
-                  "name": "Dense irregular connective tissue",
-                  "definition": "Dense irregular connective tissue of the neck"
-                },
-                {
-                  "id": "BAP_0099179",
-                  "name": "Dense regular connective tissue",
-                  "definition": "Dense regular connective tissue of the neck"
-                },
-                {
-                  "id": "BAP_0099178",
-                  "name": "Loose connective tissue (areolar)",
-                  "definition": "Areolar connective tissue of the neck"
-                },
-                {
-                  "id": "BAP_0099177",
-                  "name": "White adipose tissue",
-                  "definition": "White adipose tissue of the neck"
-                }
-              ]
-            },
-            {
               "id": "BAP_0021005",
               "name": "Neck cavities and passages",
               "definition": "Anatomical passages of the neck",
@@ -33252,6 +33220,38 @@
                       "definition": null
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "id": "BAP_0099175",
+              "name": "Neck connective tissue",
+              "definition": "Connective tissues of the neck",
+              "children": [
+                {
+                  "id": "BAP_0099176",
+                  "name": "Neck brown adipose tissue",
+                  "definition": "Brown adipose tissue of the neck"
+                },
+                {
+                  "id": "BAP_0099180",
+                  "name": "Neck dense irregular connective tissue",
+                  "definition": "Dense irregular connective tissue of the neck"
+                },
+                {
+                  "id": "BAP_0099179",
+                  "name": "Neck dense regular connective tissue",
+                  "definition": "Dense regular connective tissue of the neck"
+                },
+                {
+                  "id": "BAP_0099178",
+                  "name": "Neck loose connective tissue (areolar)",
+                  "definition": "Areolar connective tissue of the neck"
+                },
+                {
+                  "id": "BAP_0099177",
+                  "name": "Neck white adipose tissue",
+                  "definition": "White adipose tissue of the neck"
                 }
               ]
             },
