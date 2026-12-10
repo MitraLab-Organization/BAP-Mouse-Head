@@ -17891,6 +17891,54 @@
       "name": "Geniculate ganglion (R)",
       "definition": "Right geniculate ganglion; the sensory ganglion of the facial nerve",
       "parent": "BAP_0021975"
+    },
+    "BAP_0099185": {
+      "id": "BAP_0099185",
+      "name": "Ligamentum spirale cochleae (L)",
+      "definition": "Left spiral ligament of the cochlea; connective tissue of the outer wall of the cochlear duct",
+      "parent": "BAP_0099169"
+    },
+    "BAP_0099186": {
+      "id": "BAP_0099186",
+      "name": "Ligamentum spirale cochleae (R)",
+      "definition": "Right spiral ligament of the cochlea; connective tissue of the outer wall of the cochlear duct",
+      "parent": "BAP_0099169"
+    },
+    "BAP_0099187": {
+      "id": "BAP_0099187",
+      "name": "Bony labyrinth (L)",
+      "definition": "Left bony labyrinth; the cavity in the petrous temporal bone that houses the inner ear",
+      "parent": "BAP_0020603"
+    },
+    "BAP_0099188": {
+      "id": "BAP_0099188",
+      "name": "Bony labyrinth (R)",
+      "definition": "Right bony labyrinth; the cavity in the petrous temporal bone that houses the inner ear",
+      "parent": "BAP_0020603"
+    },
+    "BAP_0099189": {
+      "id": "BAP_0099189",
+      "name": "Rectus capitis lateralis (L)",
+      "definition": "Left rectus capitis lateralis; a spinal-nerve-innervated neck muscle that laterally flexes the head",
+      "parent": "BAP_0099111"
+    },
+    "BAP_0099190": {
+      "id": "BAP_0099190",
+      "name": "Rectus capitis lateralis (R)",
+      "definition": "Right rectus capitis lateralis; a spinal-nerve-innervated neck muscle that laterally flexes the head",
+      "parent": "BAP_0099111"
+    },
+    "BAP_0099191": {
+      "id": "BAP_0099191",
+      "name": "Ductus semicircularis (L)",
+      "definition": "Left semicircular duct; the membranous duct of the inner ear",
+      "parent": "BAP_0021710"
+    },
+    "BAP_0099192": {
+      "id": "BAP_0099192",
+      "name": "Ductus semicircularis (R)",
+      "definition": "Right semicircular duct; the membranous duct of the inner ear",
+      "parent": "BAP_0021711"
     }
   },
   "tree": [
@@ -17970,6 +18018,16 @@
                   "name": "Ear Cavities",
                   "definition": "Anatomical passages and spaces of the ear",
                   "children": [
+                    {
+                      "id": "BAP_0099187",
+                      "name": "Bony labyrinth (L)",
+                      "definition": "Left bony labyrinth; the cavity in the petrous temporal bone that houses the inner ear"
+                    },
+                    {
+                      "id": "BAP_0099188",
+                      "name": "Bony labyrinth (R)",
+                      "definition": "Right bony labyrinth; the cavity in the petrous temporal bone that houses the inner ear"
+                    },
                     {
                       "id": "BAP_0022011",
                       "name": "Eustachian tube (L)",
@@ -18095,6 +18153,16 @@
                   "id": "BAP_0099171",
                   "name": "Head white adipose tissue",
                   "definition": "White adipose tissue of the head"
+                },
+                {
+                  "id": "BAP_0099185",
+                  "name": "Ligamentum spirale cochleae (L)",
+                  "definition": "Left spiral ligament of the cochlea; connective tissue of the outer wall of the cochlear duct"
+                },
+                {
+                  "id": "BAP_0099186",
+                  "name": "Ligamentum spirale cochleae (R)",
+                  "definition": "Right spiral ligament of the cochlea; connective tissue of the outer wall of the cochlear duct"
                 }
               ]
             },
@@ -33124,12 +33192,26 @@
                 {
                   "id": "BAP_0021710",
                   "name": "Inner ear (L)",
-                  "definition": "Left auditory and vestibular organ"
+                  "definition": "Left auditory and vestibular organ",
+                  "children": [
+                    {
+                      "id": "BAP_0099191",
+                      "name": "Ductus semicircularis (L)",
+                      "definition": "Left semicircular duct; the membranous duct of the inner ear"
+                    }
+                  ]
                 },
                 {
                   "id": "BAP_0021711",
                   "name": "Inner ear (R)",
-                  "definition": "Right auditory and vestibular organ"
+                  "definition": "Right auditory and vestibular organ",
+                  "children": [
+                    {
+                      "id": "BAP_0099192",
+                      "name": "Ductus semicircularis (R)",
+                      "definition": "Right semicircular duct; the membranous duct of the inner ear"
+                    }
+                  ]
                 },
                 {
                   "id": "BAP_0021714",
@@ -33717,6 +33799,16 @@
                           "id": "BAP_0021935",
                           "name": "Omohyoideus (R)",
                           "definition": "Right infrahyoid muscle; depresses hyoid bone and stabilizes during speech"
+                        },
+                        {
+                          "id": "BAP_0099189",
+                          "name": "Rectus capitis lateralis (L)",
+                          "definition": "Left rectus capitis lateralis; a spinal-nerve-innervated neck muscle that laterally flexes the head"
+                        },
+                        {
+                          "id": "BAP_0099190",
+                          "name": "Rectus capitis lateralis (R)",
+                          "definition": "Right rectus capitis lateralis; a spinal-nerve-innervated neck muscle that laterally flexes the head"
                         },
                         {
                           "id": "BAP_0021932",
